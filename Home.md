@@ -72,11 +72,11 @@ Welcome to the PlaySwift5 wiki!
 
 
 ```swift
-Swift 1.0 在暑假的时候发不 随后Firefox开始使用Swift开发新浏览器项目
+Swift 1.0 在暑假的时候发布的 随后Firefox开始使用Swift开发新浏览器项目
 Swift 2.0 包括的NSError类型的强化 错误处理更强了
 Swift 2.2 更新了新功能 包括了Guard和协议的扩展支持
 
-Swift 3.0 更新了sequence序列的新功能 如何使用内联序列化函数呢?
+Swift 3.0 更新了sequence序列的新功能 如何使用内联序列化函数呢? 指的first next?
 	更面向对象的GCD 与Core Graphics
 	移除很多类的NS前缀的 如Data Bundle URL等等
 	新加入两个权限控制的关键字fileprivate和open
